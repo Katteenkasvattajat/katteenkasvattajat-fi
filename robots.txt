@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://katteenkasvattajat.fi/sitemap.xml

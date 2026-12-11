@@ -1,0 +1,23 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Static site. The repository root is the publish directory.
+# X-Robots-Tag is not set here: Netlify headers are global, not per context.
+# scripts/prepare-headers.js adds `X-Robots-Tag: noindex` to _headers only
+# when CONTEXT is deploy-preview or branch-deploy.
+[build]
+  publish = "."
+  command = "node scripts/prepare-headers.js"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+
+[[redirects]]
+  from = "https://www.katteenkasvattajat.fi/*"
+  to = "https://katteenkasvattajat.fi/:splat"
+  status = 301
+  force = true

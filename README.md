@@ -1,1 +1,38 @@
-# katteenkasvattajat-fi
+# Katteenkasvattajat
+
+Staattinen sivusto osoitteeseen [katteenkasvattajat.fi](https://katteenkasvattajat.fi). Julkaisu tapahtuu Netlifyyn. Julkaisuhakemisto on repositorion juuri.
+
+## Sivut
+
+- `/` etusivu
+- `/palvelut/` palvelut
+- `/meista/` Henri Vehmas
+- `/kartoitus/` maksuton kartoitus ja lomake
+- `/kiitos/` kiitos (noindex, ei sitemapissa)
+- `/tietosuoja/` tietosuojaseloste ja evästeet
+- `/404.html`
+
+## Paikallinen esikatselu
+
+```bash
+python3 -m http.server 8080
+```
+
+Avaa `http://localhost:8080/`.
+
+## Netlify
+
+- Lomake `kartoitus` käyttää Netlify Formsia. Ota lomakkeiden tunnistus käyttöön Netlifyn käyttöliittymässä ja julkaise uudelleen, jotta lähetykset tallentuvat.
+- Ohjaa lomakeilmoitukset osoitteeseen `henri@katteenkasvattajat.fi`.
+- Deploy preview- ja branch-deploy -konteksteissa `scripts/prepare-headers.js` lisää `X-Robots-Tag: noindex`. Tuotantoon sitä ei lisätä.
+- Älä muuta sähköpostin DNS-tietueita (MX, SPF, DKIM, DMARC), kun domain liitetään.
+
+## Julkaisua odottavat tiedot
+
+Näitä ei ole keksitty sivulle:
+
+- Y-tunnus lisätään yrityksen rekisteröinnin yhteydessä
+- Puhelinnumero lisätään julkaisun yhteydessä
+- Henrin kuva lisätään ennen julkaisua
+
+Slogan: Enemmän kauppaa. Parempaa katetta. Kartoitus: 30 minuuttia, maksuton. Toimialue: Uusimaa.
