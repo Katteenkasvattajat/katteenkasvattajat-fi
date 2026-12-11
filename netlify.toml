@@ -1,10 +1,12 @@
 "$schema" = "https://open-api.netlify.com/netlify.schema.json"
 
-# Static site. The repository root is the publish directory.
+# Static site. base overrides a Netlify UI base directory so the build
+# runs from the repository root. publish is that same root.
 # X-Robots-Tag is not set here: Netlify headers are global, not per context.
 # scripts/prepare-headers.js adds `X-Robots-Tag: noindex` to _headers only
 # when CONTEXT is deploy-preview or branch-deploy.
 [build]
+  base = "."
   publish = "."
   command = "node scripts/prepare-headers.js"
 
