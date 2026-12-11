@@ -35,6 +35,6 @@ Näitä ei ole keksitty sivulle:
 - Puhelinnumero lisätään julkaisun yhteydessä
 - Henrin kuva lisätään ennen julkaisua
 
-Slogan: Enemmän kauppaa. Parempaa katetta. Kartoitus: 30 minuuttia, maksuton, puhelimessa tai videolla. Kohderyhmä: remontti-, rakennus- ja talotekniikkayritykset koko Suomessa (esimerkiksi LVI, sähkö, kattotyöt, maalaus, purku ja remontit).
+Slogan: Enemmän kauppaa. Parempaa katetta. Kartoitus: 15 minuuttia, maksuton, puhelimessa tai videolla. Ajan voi valita myös kalenterista: https://api.leadconnectorhq.com/widget/bookings/katteenkasvattajat-maksuton-kartoitus Kohderyhmä: remontti-, rakennus- ja talotekniikkayritykset koko Suomessa (esimerkiksi LVI, sähkö, kattotyöt, maalaus, purku ja remontit).
 
 Logo on v3 B1 (K ja kultainen kasvunuoli). Otsikkopalkissa on sloganiton vaakamerkki (`logo-v3-b1-header-vaalea.svg` vaalealla, `logo-v3-b1-header-tumma.svg` tummalla). Alatunnisteessa on tumma vaakamerkki sloganilla (`logo-v3-b1-tumma.svg`). Favicon on `logo-v3-b1-ikoni.svg` ja `logo-v3-b1-ikoni.png`.
