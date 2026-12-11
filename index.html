@@ -105,7 +105,7 @@
           <p class="eyebrow">Kasvukumppani remontti-, rakennus- ja talotekniikkayrityksille</p>
           <h1>Enemmän kauppaa. Parempaa katetta.</h1>
           <p class="hero-sub">Ennen kuin ostat lisää liidejä, otetaan nykyisistä enemmän irti.</p>
-          <p class="lede">Autamme yritystäsi saamaan enemmän kauppaa avoimista tarjouksista, vanhoista yhteydenotoista ja uusista asiakkaista. Yhdistämme myynnin, markkinoinnin ja automaation yhdeksi toimivaksi kokonaisuudeksi.</p>
+          <p class="lede">Saat enemmän kauppaa avoimista tarjouksista, vanhoista yhteydenotoista ja uusista asiakkaista. Myynti, markkinointi ja automaatio kootaan yhdeksi kokonaisuudeksi.</p>
           <div class="actions">
             <a class="btn btn-primary" href="/kartoitus/" data-track="click_cta">Varaa maksuton kartoitus</a>
           </div>
@@ -176,8 +176,8 @@
         <div>
           <p class="eyebrow">Henri Vehmas</p>
           <h2>Yrittäjältä yrittäjälle</h2>
-          <p>Henri on perustanut ja kasvattanut yritystä ja johtanut talotekniikka-alan yritystä toimitusjohtajana vuodesta 2023. Hän on myynyt remontti- ja talotekniikka-alan palveluja käytännössä ja rakentanut myyntiorganisaatiota. Hänellä on rakennusalan koulutus.</p>
-          <p>Hän tietää arjesta, miltä näyttää, kun yrittäjä myy, laskuttaa ja johtaa samaan aikaan, ja miten helposti tarjouksen perään soittaminen jää tekemättä.</p>
+          <p>Henri on perustanut ja kasvattanut yritystä, johtanut talotekniikka-alan yritystä toimitusjohtajana vuodesta 2023 ja myynyt alan töitä käytännössä. Hänellä on rakennusalan koulutus ja kokemusta myyntiorganisaation rakentamisesta.</p>
+          <p>Hän tietää, miltä näyttää, kun yrittäjä myy, laskuttaa ja johtaa samaan aikaan – ja miten helposti perään soittaminen jää tekemättä.</p>
           <ul class="checklist">
             <li>Yrityksen perustaminen ja kasvattaminen</li>
             <li>Toimitusjohtajakokemus talotekniikka-alalla</li>
@@ -216,21 +216,61 @@
         <div class="card-grid card-grid-3">
           <a class="card card-link" href="/palvelut/#tarjousseuranta">
             <h3>Tarjousseuranta</h3>
-            <p>Avoimet tarjoukset eivät jää seisomaan. Muistutamme asiakasta sovittuna ajankohtana ja nostamme esiin ne, joihin sinun kannattaa itse tarttua puhelimeen.</p>
+            <p>Avoimet tarjoukset eivät jää seisomaan. Muistutamme sovittuna aikana ja nostamme esiin ne, joihin kannattaa soittaa itse.</p>
             <span class="card-more">Lue tarjousseurannasta</span>
           </a>
           <a class="card card-link" href="/palvelut/#vanhat-liidit">
             <h3>Vanhojen liidien aktivointi</h3>
-            <p>Vanhat yhteydenotot on jo hankittu. Otamme ne uudelleen käyttöön ennen kuin ostat uusia.</p>
+            <p>Vanhat yhteydenotot on jo hankittu. Otamme ne käyttöön ennen kuin ostat uusia.</p>
             <span class="card-more">Lue vanhojen liidien aktivoinnista</span>
           </a>
           <a class="card card-link" href="/palvelut/#mainonta">
             <h3>Mainonta, verkkosivut ja haku</h3>
-            <p>Kun seuranta toimii, haemme uusia asiakkaita Googlessa ja Metassa. Verkkosivut ja hakukonenäkyvyys tukevat samaa tavoitetta.</p>
+            <p>Kun seuranta toimii, haemme uusia asiakkaita Googlessa ja Metassa. Sivut ja haku tukevat samaa tavoitetta.</p>
             <span class="card-more">Lue mainonnasta ja hauista</span>
           </a>
         </div>
         <p class="more-link"><a href="/palvelut/">Lue lisää palveluista</a></p>
+      </div>
+    </section>
+
+    <section class="section band-white" id="laskuri">
+      <div class="container">
+        <div class="calc" id="myyntilaskuri">
+          <h2>Esimerkkilaskelma – havainnollistus, ei lupaus</h2>
+          <p>Näet, mitä yksi lisäkauppa seurannasta voi tarkoittaa. Laskuri havainnollistaa laskutavan, ei lupaa tulosta.</p>
+          <div class="calc-layout">
+            <div class="calc-fields">
+              <div class="field">
+                <label for="tarjouksia">Tarjouksia / kk</label>
+                <input id="tarjouksia" type="number" inputmode="decimal" min="0" step="1" value="20">
+              </div>
+              <div class="field">
+                <label for="kaupan-arvo">Keskimääräinen kaupan arvo (€)</label>
+                <input id="kaupan-arvo" type="number" inputmode="decimal" min="0" step="1" value="5000">
+              </div>
+              <div class="field">
+                <label for="kauppaprosentti">Nykyinen kauppaprosentti (%)</label>
+                <input id="kauppaprosentti" type="number" inputmode="decimal" min="0" max="100" step="1" value="25">
+              </div>
+              <div class="field">
+                <label for="parannus">Oletettu parannus kauppaprosenttiin (%-yks.)</label>
+                <input id="parannus" type="number" inputmode="decimal" min="0" max="100" step="1" value="5">
+              </div>
+              <div class="field field-span">
+                <label for="myyntikate">Myyntikate (%)</label>
+                <input id="myyntikate" type="number" inputmode="decimal" min="0" max="100" step="1" value="35">
+              </div>
+            </div>
+            <div class="calc-results" aria-live="polite">
+              <p><span>Laskennallinen lisämyynti / kk</span><strong id="lisamyynti-kk">5 000 € / kk</strong></p>
+              <p><span>Laskennallinen lisämyynti / vuosi</span><strong id="lisamyynti-vuosi">60 000 € / vuosi</strong></p>
+              <p><span>Laskennallinen lisämyyntikate / vuosi</span><strong id="lisakate-vuosi">21 000 € / vuosi</strong></p>
+            </div>
+          </div>
+          <p class="disclaimer">Luvut havainnollistavat laskutavan. Ne eivät ole lupaus tai tulosennuste. Parannus rajataan niin, ettei kauppaprosentti ylitä 100 %. Kartoituksessa käytämme sinun lukujasi.</p>
+          <p class="calc-cta"><a class="btn btn-primary" href="/kartoitus/" data-track="click_cta">Selvitetään yrityksesi todellinen myyntipotentiaali</a></p>
+        </div>
       </div>
     </section>
 
@@ -274,52 +314,12 @@
       </div>
     </section>
 
-    <section class="section band-white" id="laskuri">
-      <div class="container">
-        <div class="calc" id="myyntilaskuri">
-          <h2>Esimerkkilaskelma – havainnollistus, ei lupaus</h2>
-          <p>Näet, mitä jo yhden sulkeutuvan tarjouksen seuranta voi tarkoittaa. Laskuri havainnollistaa laskutavan. Se ei ole lupaus.</p>
-          <div class="calc-layout">
-            <div class="calc-fields">
-              <div class="field">
-                <label for="tarjouksia">Tarjouksia / kk</label>
-                <input id="tarjouksia" type="number" inputmode="decimal" min="0" step="1" value="20">
-              </div>
-              <div class="field">
-                <label for="kaupan-arvo">Keskimääräinen kaupan arvo (€)</label>
-                <input id="kaupan-arvo" type="number" inputmode="decimal" min="0" step="1" value="5000">
-              </div>
-              <div class="field">
-                <label for="kauppaprosentti">Nykyinen kauppaprosentti (%)</label>
-                <input id="kauppaprosentti" type="number" inputmode="decimal" min="0" max="100" step="1" value="25">
-              </div>
-              <div class="field">
-                <label for="parannus">Oletettu parannus kauppaprosenttiin (%-yks.)</label>
-                <input id="parannus" type="number" inputmode="decimal" min="0" max="100" step="1" value="5">
-              </div>
-              <div class="field field-span">
-                <label for="myyntikate">Myyntikate (%)</label>
-                <input id="myyntikate" type="number" inputmode="decimal" min="0" max="100" step="1" value="35">
-              </div>
-            </div>
-            <div class="calc-results" aria-live="polite">
-              <p><span>Laskennallinen lisämyynti / kk</span><strong id="lisamyynti-kk">5 000 € / kk</strong></p>
-              <p><span>Laskennallinen lisämyynti / vuosi</span><strong id="lisamyynti-vuosi">60 000 € / vuosi</strong></p>
-              <p><span>Laskennallinen lisämyyntikate / vuosi</span><strong id="lisakate-vuosi">21 000 € / vuosi</strong></p>
-            </div>
-          </div>
-          <p class="disclaimer">Luvut ovat esimerkkilukuja laskutavan havainnollistamiseen, eivät lupaus tai tulosennuste. Parannus rajataan niin, että kauppaprosentti ei ylitä 100 %. Kartoituksessa laskemme saman sinun omilla luvuillasi.</p>
-          <p class="calc-cta"><a class="btn btn-primary" href="/kartoitus/" data-track="click_cta">Selvitetään yrityksesi todellinen myyntipotentiaali</a></p>
-        </div>
-      </div>
-    </section>
-
     <section class="section">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Kenelle</p>
           <h2>Yrittäjälle, joka johtaa myyntiä itse</h2>
-          <p>Autamme remontti-, rakennus- ja talotekniikkayrityksiä koko Suomessa, joissa omistaja tai toimitusjohtaja tekee myyntiä oman työn ohella. Esimerkiksi LVI-, sähkö-, katto-, maalaus-, purku- ja remonttiyrityksiä. Tarjouksia ja yhteydenottoja on tehty enemmän kuin niistä on seurattu.</p>
+          <p>Autamme remontti-, rakennus- ja talotekniikkayrityksiä koko Suomessa, joissa omistaja myy oman työn ohella: LVI, sähkö, katto, maalaus, purku ja remontit. Tarjouksia on lähtenyt enemmän kuin niitä on seurattu.</p>
           <p class="muted">Toimimme koko Suomessa. Kartoitus tehdään puhelimessa tai videolla.</p>
         </div>
       </div>
@@ -365,6 +365,9 @@
     <p>© 2026 Katteenkasvattajat</p>
   </div>
 </footer>
+  <div class="sticky-cta">
+    <a class="btn btn-primary" href="/kartoitus/" data-track="click_cta">Varaa maksuton kartoitus</a>
+  </div>
   <div id="cookie-banner" class="cookie-banner" hidden>
   <div class="cookie-banner-inner">
     <p>Sivusto toimii ilman seurantaevästeitä. Analytiikka ja markkinointi käynnistyvät vain, jos hyväksyt ne. Valinta tallentuu selaimeesi, ja voit muuttaa sen myöhemmin.</p>

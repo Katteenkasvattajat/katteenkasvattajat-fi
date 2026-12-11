@@ -138,8 +138,8 @@
       <div class="container kartoitus-layout">
         <div class="kartoitus-form-wrap">
           <div class="form-card">
-            <h2>Kerro yrityksestäsi</h2>
-            <p>Täytä alle. Se vie noin minuutin.</p>
+            <h2>Varaa maksuton kartoitus</h2>
+            <p>Selvitetään yhdessä, kuinka paljon yrityksesi myynnissä on hyödyntämätöntä potentiaalia.</p>
             <form name="kartoitus" method="POST" action="/kiitos" data-netlify="true" netlify-honeypot="bot-field">
   <input type="hidden" name="form-name" value="kartoitus">
   <input type="hidden" name="subject" value="Uusi kartoituspyyntö – Katteenkasvattajat (%{submissionId})">
@@ -161,63 +161,24 @@
       <p class="field-error" id="nimi-error" hidden></p>
     </div>
     <div class="field">
-      <label for="yritys">Yritys</label>
+      <label for="yritys">Yrityksen nimi</label>
       <input id="yritys" name="yritys" type="text" autocomplete="organization" required maxlength="160" aria-describedby="yritys-error">
       <p class="field-error" id="yritys-error" hidden></p>
     </div>
     <div class="field">
+      <label for="puhelin">Puhelinnumero</label>
+      <input id="puhelin" name="puhelin" type="tel" autocomplete="tel" inputmode="tel" required maxlength="40" aria-describedby="puhelin-error">
+      <p class="field-error" id="puhelin-error" hidden></p>
+    </div>
+    <div class="field">
       <label for="email">Sähköposti</label>
-      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="160" aria-describedby="email-help email-error">
-      <p class="field-help" id="email-help">Vastaamme tähän osoitteeseen.</p>
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="160" aria-describedby="email-error">
       <p class="field-error" id="email-error" hidden></p>
-    </div>
-    <div class="field">
-      <label for="puhelin">Puhelin (vapaaehtoinen)</label>
-      <input id="puhelin" name="puhelin" type="tel" autocomplete="tel" inputmode="tel" maxlength="40" aria-describedby="puhelin-help">
-      <p class="field-help" id="puhelin-help">Jos haluat, että soitamme.</p>
-    </div>
-    <div class="field field-span">
-      <label for="verkkosivu">Verkkosivusto (vapaaehtoinen)</label>
-      <input id="verkkosivu" name="verkkosivu" type="url" autocomplete="url" inputmode="url" maxlength="200" placeholder="https://" aria-describedby="verkkosivu-help verkkosivu-error">
-      <p class="field-help" id="verkkosivu-help">Jos yrityksellä on sivu, lisää osoite muodossa https://yritys.fi.</p>
-      <p class="field-error" id="verkkosivu-error" hidden></p>
-    </div>
-    <div class="field field-span">
-      <label for="paikkakunta">Paikkakunta ja toiminta-alue (vapaaehtoinen)</label>
-      <input id="paikkakunta" name="paikkakunta" type="text" maxlength="120" placeholder="Esim. Tampere / Pirkanmaa" autocomplete="address-level2">
-    </div>
-    <div class="field">
-      <label for="toimiala">Toimiala (vapaaehtoinen)</label>
-      <select id="toimiala" name="toimiala">
-        <option value="">Valitse</option>
-        <option>LVI</option>
-        <option>Sähkö</option>
-        <option>Kattotyöt / kattopinnoitus</option>
-        <option>Remontti- ja rakennusurakointi</option>
-        <option>Purku ja haitta-ainetyöt</option>
-        <option>Muu paikallinen palveluala</option>
-      </select>
-    </div>
-    <div class="field">
-      <label for="liikevaihto">Yrityksen liikevaihto (vapaaehtoinen)</label>
-      <select id="liikevaihto" name="liikevaihto" aria-describedby="liikevaihto-help">
-        <option value="">Valitse</option>
-        <option>alle 0,5 M€</option>
-        <option>0,5–1 M€</option>
-        <option>1–5 M€</option>
-        <option>yli 5 M€</option>
-        <option>en halua kertoa</option>
-      </select>
-      <p class="field-help" id="liikevaihto-help">Auttaa meitä valmistautumaan.</p>
-    </div>
-    <div class="field field-span">
-      <label for="viesti">Mikä myynnissä mietityttää? (vapaaehtoinen)</label>
-      <textarea id="viesti" name="viesti" maxlength="500" placeholder="Esim. avoimet tarjoukset, vanhat yhteydenotot tai hiljaiset kuukaudet." aria-describedby="viesti-help"></textarea>
-      <p class="field-help" id="viesti-help"><span id="viesti-count">0 / 500</span>. Enintään 500 merkkiä.</p>
     </div>
   </div>
   <div class="form-actions">
-    <button class="btn btn-primary btn-block" type="submit">Lähetä kartoituspyyntö</button>
+    <button class="btn btn-primary btn-block" type="submit">Varaa maksuton kartoitus</button>
+    <p class="form-micro">30 minuuttia • Ei sitoumuksia</p>
     <p class="form-note">Käytämme tietojasi vain yhteydenottoon ja kartoituksen valmisteluun. Lue lisää: <a href="/tietosuoja/">tietosuojaseloste</a>.</p>
   </div>
 </form>

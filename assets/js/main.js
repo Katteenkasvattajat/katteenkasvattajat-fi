@@ -167,11 +167,15 @@
   function messageFor(input) {
     if (input.name === "nimi" && !input.value.trim()) return "Kerro nimesi.";
     if (input.name === "yritys" && !input.value.trim()) return "Kerro yrityksesi nimi.";
+    if (input.name === "puhelin") {
+      var raw = input.value.trim();
+      var digits = raw.replace(/\D/g, "");
+      if (!raw) return "Kerro puhelinnumerosi.";
+      if (/[^0-9+\s().-]/.test(raw) || digits.length < 6 || digits.length > 15) return "Tarkista puhelinnumero.";
+      return "";
+    }
     if (input.name === "email" && (input.validity.valueMissing || input.validity.typeMismatch || !input.value.trim())) {
       return "Tarkista sähköpostiosoite.";
-    }
-    if (input.name === "verkkosivu" && input.value.trim() && input.validity.typeMismatch) {
-      return "Tarkista verkkosivun osoite. Käytä muotoa https://yritys.fi.";
     }
     return "";
   }
@@ -286,7 +290,7 @@
       fields.forEach(function (input) {
         if (!input.name || input.name === "bot-field" || input.type === "hidden") return;
         var msg = messageFor(input);
-        if ((input.required || input.name === "verkkosivu") && msg) {
+        if (msg) {
           showFieldError(input, msg);
           if (!invalid) {
             invalid = true;

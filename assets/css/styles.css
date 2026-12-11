@@ -14,7 +14,7 @@
   --color-text: #171C1A;
   --color-text-muted: #4C5652;
   --color-text-on-dark: #F5F4EE;
-  --color-text-muted-on-dark: #B7C3BE;
+  --color-text-muted-on-dark: #E7ECE9;
   --color-danger: #6E2C2C;
   --font-heading: "Manrope", "Segoe UI", system-ui, sans-serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
@@ -204,7 +204,14 @@ ol {
 .page-intro .eyebrow,
 .cta-band .eyebrow,
 .on-dark .eyebrow {
-  color: var(--color-gold);
+  color: var(--color-text-muted-on-dark);
+}
+
+.hero .eyebrow::before,
+.page-intro .eyebrow::before,
+.cta-band .eyebrow::before,
+.on-dark .eyebrow::before {
+  background: var(--color-gold);
 }
 
 .lede {
@@ -216,7 +223,7 @@ ol {
 .hero .lede,
 .page-intro .lede,
 .cta-band .lede {
-  color: var(--color-text-muted-on-dark);
+  color: var(--color-text-on-dark);
 }
 
 .slogan {
@@ -333,7 +340,7 @@ ol {
 .page-intro .text-link:hover,
 .cta-band .text-link:hover,
 .site-footer a:hover {
-  color: var(--color-gold);
+  color: var(--color-text-on-dark);
 }
 
 .actions {
@@ -618,7 +625,7 @@ body.nav-lock {
   margin: 0.95rem 0 0;
   padding: 0;
   list-style: none;
-  color: var(--color-gold);
+  color: var(--color-text-muted-on-dark);
   font-weight: 600;
   font-size: 0.98rem;
 }
@@ -626,7 +633,7 @@ body.nav-lock {
 .hero-tags li:not(:last-child)::after {
   content: "|";
   margin: 0 0.55rem;
-  color: var(--color-gold);
+  color: var(--color-text-muted-on-dark);
 }
 
 .dash {
@@ -672,7 +679,7 @@ body.nav-lock {
   padding: 0.28rem 0.6rem;
   border-radius: 999px;
   background: var(--color-green);
-  color: var(--color-gold);
+  color: var(--color-text-on-dark);
   font-family: var(--font-heading);
   font-size: 0.72rem;
   font-weight: 800;
@@ -972,6 +979,10 @@ figcaption,
   margin-bottom: 1rem;
 }
 
+.page-intro .crumbs {
+  color: var(--color-text-muted-on-dark);
+}
+
 .crumbs ol {
   display: flex;
   flex-wrap: wrap;
@@ -985,7 +996,7 @@ figcaption,
 }
 
 .crumbs a:hover {
-  color: var(--color-gold);
+  color: var(--color-text-on-dark);
 }
 
 .crumbs li:not(:last-child)::after {
@@ -1019,7 +1030,7 @@ figcaption,
 
 .anchor-nav a:hover {
   border-color: var(--color-gold);
-  color: var(--color-gold);
+  color: var(--color-text-on-dark);
 }
 
 .service-block + .service-block,
@@ -1252,6 +1263,13 @@ figcaption,
   margin-top: 1rem;
 }
 
+.form-micro {
+  margin: 0.7rem 0 0;
+  color: var(--color-text);
+  font-size: 0.95rem;
+  text-align: center;
+}
+
 .hp,
 .hp * {
   position: absolute;
@@ -1355,7 +1373,7 @@ code {
 }
 
 .footer-list button:hover {
-  color: var(--color-gold);
+  color: var(--color-text-on-dark);
 }
 
 .footer-list button:focus-visible {
@@ -1622,10 +1640,106 @@ code {
   }
 }
 
+.sticky-cta {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  html:has(body:not([data-page="kartoitus"]):not([data-page="kiitos"])) {
+    scroll-padding-bottom: calc(5.4rem + env(safe-area-inset-bottom));
+  }
+
+  body:not([data-page="kartoitus"]):not([data-page="kiitos"]) {
+    padding-bottom: calc(5.4rem + env(safe-area-inset-bottom));
+  }
+
+  body:not([data-page="kartoitus"]):not([data-page="kiitos"]) .sticky-cta {
+    display: block;
+    position: fixed;
+    z-index: 65;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #103C32;
+    border-top: 1px solid #3A5E54;
+    padding: 0.6rem 0.9rem calc(0.6rem + env(safe-area-inset-bottom));
+  }
+
+  .sticky-cta .btn {
+    width: 100%;
+  }
+
+  body.nav-lock .sticky-cta {
+    display: none;
+  }
+
+  body:not([data-page="kartoitus"]):not([data-page="kiitos"]) .cookie-banner {
+    bottom: calc(5.15rem + env(safe-area-inset-bottom));
+  }
+
+  body[data-page="etusivu"] .hero,
+  body[data-page="palvelut"] .page-intro {
+    padding: 1.85rem 0 1.6rem;
+  }
+
+  body[data-page="etusivu"] .section,
+  body[data-page="palvelut"] .section,
+  body[data-page="etusivu"] .cta-band,
+  body[data-page="palvelut"] .cta-band {
+    padding: 2rem 0;
+  }
+
+  body[data-page="etusivu"] .section-head,
+  body[data-page="palvelut"] .section-head {
+    margin-bottom: 1.1rem;
+  }
+
+  body[data-page="etusivu"] .hero-grid,
+  body[data-page="etusivu"] .card-grid,
+  body[data-page="etusivu"] .signal-list,
+  body[data-page="etusivu"] .step-list,
+  body[data-page="palvelut"] .step-list,
+  body[data-page="etusivu"] .profile {
+    gap: 0.7rem;
+  }
+
+  body[data-page="etusivu"] .card,
+  body[data-page="etusivu"] .step,
+  body[data-page="etusivu"] .calc,
+  body[data-page="etusivu"] .signal-list li,
+  body[data-page="palvelut"] .service-block,
+  body[data-page="palvelut"] .step,
+  body[data-page="palvelut"] .faq-item,
+  body[data-page="palvelut"] .calc,
+  body[data-page="palvelut"] .note {
+    padding: 0.95rem 0.9rem 0.85rem;
+  }
+
+  body[data-page="etusivu"] .signal-list li {
+    padding-left: 3.4rem;
+  }
+
+  body[data-page="etusivu"] main p,
+  body[data-page="palvelut"] main p {
+    margin-bottom: 0.65rem;
+  }
+
+  body[data-page="etusivu"] .checklist li,
+  body[data-page="palvelut"] .checklist li {
+    margin: 0.3rem 0;
+  }
+
+  body[data-page="etusivu"] .actions,
+  body[data-page="palvelut"] .actions {
+    margin-top: 1rem;
+  }
+}
+
 @media print {
   .site-header,
   .site-footer,
   .cookie-banner,
+  .sticky-cta,
   .nav-backdrop,
   .actions,
   .cta-band {
