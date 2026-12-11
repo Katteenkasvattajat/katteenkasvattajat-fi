@@ -377,13 +377,18 @@ ol {
 
 .logo-link {
   display: block;
+  min-width: 0;
   line-height: 0;
 }
 
-.logo-link img,
+.logo-link img {
+  width: min(200px, calc(100vw - 8.5rem));
+  height: auto;
+}
+
 .footer-logo {
-  height: 36px;
-  width: auto;
+  width: min(250px, 100%);
+  height: auto;
 }
 
 .nav-toggle {
@@ -1324,10 +1329,6 @@ code {
 @media (max-width: 719px) {
   .signal-list {
     grid-template-columns: 1fr;
-  }
-
-  .logo-link img {
-    height: 32px;
   }
 }
 
