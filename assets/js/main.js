@@ -353,10 +353,62 @@
     });
   });
 
+  function setupCalculator() {
+    var root = document.getElementById("myyntilaskuri");
+    if (!root) return;
+
+    var fields = {
+      tarjouksia: document.getElementById("tarjouksia"),
+      arvo: document.getElementById("kaupan-arvo"),
+      nykyinen: document.getElementById("kauppaprosentti"),
+      parannus: document.getElementById("parannus"),
+      kate: document.getElementById("myyntikate")
+    };
+    var outKk = document.getElementById("lisamyynti-kk");
+    var outVuosi = document.getElementById("lisamyynti-vuosi");
+    var outKate = document.getElementById("lisakate-vuosi");
+
+    function num(input, max) {
+      var raw = String(input.value).trim().replace(",", ".");
+      var value = raw === "" ? 0 : Number(raw);
+      if (!isFinite(value) || value < 0) value = 0;
+      if (typeof max === "number") value = Math.min(value, max);
+      return value;
+    }
+
+    function euro(amount) {
+      var rounded = Math.round(amount);
+      if (!isFinite(rounded) || rounded < 0) rounded = 0;
+      var formatted = new Intl.NumberFormat("fi-FI", { maximumFractionDigits: 0 }).format(rounded);
+      return formatted.replace(/[\u00A0\u202F]/g, " ") + " €";
+    }
+
+    function render() {
+      var tarjouksia = num(fields.tarjouksia);
+      var arvo = num(fields.arvo);
+      var nykyinen = num(fields.nykyinen, 100);
+      var parannus = num(fields.parannus, 100);
+      var kate = num(fields.kate, 100);
+      var room = Math.max(0, 100 - nykyinen);
+      var effective = Math.min(parannus, room);
+      var kk = tarjouksia * (effective / 100) * arvo;
+      var vuosi = kk * 12;
+      var kateVuosi = vuosi * (kate / 100);
+      outKk.textContent = euro(kk) + " / kk";
+      outVuosi.textContent = euro(vuosi) + " / vuosi";
+      outKate.textContent = euro(kateVuosi) + " / vuosi";
+    }
+
+    root.addEventListener("input", render);
+    root.addEventListener("change", render);
+    render();
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     setupNav();
     setupConsent();
     setupForm();
     setupThanks();
+    setupCalculator();
   });
 })();
