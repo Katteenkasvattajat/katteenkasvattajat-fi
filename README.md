@@ -35,6 +35,6 @@ Näitä ei ole keksitty sivulle:
 - Puhelinnumero lisätään julkaisun yhteydessä
 - Henrin kuva lisätään ennen julkaisua
 
-Slogan: Enemmän kauppaa. Parempaa katetta. Kartoitus: 30 minuuttia, maksuton. Toimialue: Uusimaa.
+Slogan: Enemmän kauppaa. Parempaa katetta. Kartoitus: 30 minuuttia, maksuton. Toimialue: koko Suomi.
 
 Logo on v3 B1 (K ja kultainen kasvunuoli). Otsikkopalkissa on sloganiton vaakamerkki (`logo-v3-b1-header-vaalea.svg` vaalealla, `logo-v3-b1-header-tumma.svg` tummalla). Alatunnisteessa on tumma vaakamerkki sloganilla (`logo-v3-b1-tumma.svg`). Favicon on `logo-v3-b1-ikoni.svg` ja `logo-v3-b1-ikoni.png`.
