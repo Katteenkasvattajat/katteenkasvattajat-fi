@@ -798,6 +798,12 @@ body.nav-lock {
   font-size: 0.95rem;
 }
 
+.calc-results .disclaimer {
+  margin-top: 0.15rem;
+  padding: 0;
+  background: transparent;
+}
+
 .calc-results strong {
   display: block;
   margin-top: 0.2rem;
@@ -1267,6 +1273,71 @@ figcaption,
   text-align: center;
 }
 
+.form-card + .form-card {
+  margin-top: 1rem;
+}
+
+.tick-list {
+  list-style: none;
+  margin: 0.2rem 0 1rem;
+}
+
+.tick-list li {
+  position: relative;
+  padding-left: 1.45rem;
+  margin: 0.4rem 0;
+}
+
+.tick-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--color-green);
+  font-weight: 700;
+}
+
+.pillars {
+  list-style: none;
+  display: grid;
+}
+
+.pillars li {
+  padding: 1rem 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.pillars h3 {
+  margin-bottom: 0.35rem;
+}
+
+@media (max-width: 767px) {
+  body[data-page="meista"] .principle {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    border-top: 1px solid var(--color-border);
+    padding: 1rem 0;
+  }
+
+  body[data-page="meista"] .principle-grid {
+    gap: 0;
+  }
+}
+
+@media (min-width: 800px) {
+  .pillars {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .pillars li {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 1.2rem 1.2rem 1.05rem;
+  }
+}
+
 .hp,
 .hp * {
   position: absolute;
@@ -1552,6 +1623,10 @@ code {
   .form-card {
     position: sticky;
     top: 5.6rem;
+  }
+
+  .kartoitus-form-wrap .form-card {
+    position: static;
   }
 
   .step-list,

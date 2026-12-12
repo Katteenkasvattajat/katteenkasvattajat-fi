@@ -6,6 +6,9 @@ Staattinen sivusto osoitteeseen [katteenkasvattajat.fi](https://katteenkasvattaj
 
 - `/` etusivu
 - `/palvelut/` palvelut
+- `/palvelut/tarjousseuranta/` tarjousseuranta
+- `/palvelut/vanhojen-liidien-aktivointi/` vanhojen liidien aktivointi
+- `/palvelut/rakennusalan-markkinointi/` rakennusalan markkinointi
 - `/meista/` yritys
 - `/kartoitus/` maksuton kartoitus ja lomake
 - `/kiitos/` kiitos (noindex, ei sitemapissa)
