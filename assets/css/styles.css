@@ -1801,6 +1801,238 @@ code {
   }
 }
 
+.phase-forest .phase-label,
+.phase-emerald .phase-label,
+.phase-cream .phase-label,
+.phase-badge,
+.phase-label,
+.band-forest .step-no,
+.work-flow .step-no,
+.mini-no {
+  display: inline-block;
+  width: auto;
+  margin: 0 0 0.75rem;
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  background: #C5A46D;
+  color: #171C1A;
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.phase-forest,
+.phase-card.phase-forest {
+  background: #103C32;
+  border-color: #103C32;
+  border-top: 4px solid #C5A46D;
+  color: #F5F4EE;
+}
+
+.phase-emerald,
+.phase-card.phase-emerald {
+  background: #164A3E;
+  border-color: #164A3E;
+  border-top: 4px solid #C5A46D;
+  color: #F5F4EE;
+}
+
+.phase-cream,
+.phase-card.phase-cream {
+  background: #F5F4EE;
+  border-color: #DCD8CC;
+  border-top: 4px solid #C5A46D;
+  color: #171C1A;
+}
+
+.phase-forest h2,
+.phase-forest h3,
+.phase-forest p,
+.phase-forest li,
+.phase-forest .list-label,
+.phase-emerald h2,
+.phase-emerald h3,
+.phase-emerald p,
+.phase-emerald li,
+.phase-emerald .list-label,
+.phase-card.phase-forest h3,
+.phase-card.phase-forest p,
+.phase-card.phase-emerald h3,
+.phase-card.phase-emerald p {
+  color: #F5F4EE;
+}
+
+.phase-forest .tone,
+.phase-emerald .tone,
+.phase-card.phase-forest .card-more,
+.phase-card.phase-emerald .card-more {
+  color: #E7ECE9;
+  border-top-color: #3A5E54;
+}
+
+.phase-forest a,
+.phase-emerald a,
+.phase-card.phase-forest,
+.phase-card.phase-emerald {
+  color: #F5F4EE;
+}
+
+.phase-forest .checklist li::before,
+.phase-emerald .checklist li::before {
+  background: #C5A46D;
+}
+
+.phase-cream h2,
+.phase-cream h3,
+.phase-cream p,
+.phase-cream li,
+.phase-card.phase-cream h3,
+.phase-card.phase-cream p {
+  color: #171C1A;
+}
+
+.phase-cream .tone,
+.phase-card.phase-cream .card-more {
+  color: #4C5652;
+}
+
+.phase-card:hover h3,
+.phase-card:hover {
+  color: inherit;
+}
+
+.phase-card .phase-badge {
+  align-self: flex-start;
+}
+
+.band-forest {
+  background: #103C32;
+  color: #F5F4EE;
+}
+
+.band-forest h2,
+.band-forest .section-head p,
+.band-forest .step h3,
+.band-forest .step p {
+  color: #F5F4EE;
+}
+
+.band-forest .eyebrow {
+  color: #E7ECE9;
+}
+
+.band-forest .eyebrow::before {
+  background: #C5A46D;
+}
+
+.band-forest .step {
+  background: #164A3E;
+  border-color: #164A3E;
+}
+
+.band-forest .prep {
+  background: #164A3E;
+  border-left-color: #C5A46D;
+  color: #F5F4EE;
+}
+
+.band-forest .promise {
+  background: #F5F4EE;
+  color: #171C1A;
+}
+
+.band-forest .promise h2,
+.band-forest .promise li {
+  color: #171C1A;
+}
+
+.mini-steps li {
+  padding: 0.95rem 1rem 0.9rem 4.2rem;
+  background: #164A3E;
+  border-radius: 16px;
+  color: #F5F4EE;
+}
+
+.mini-steps strong {
+  color: #F5F4EE;
+}
+
+.mini-no {
+  top: 1rem;
+  left: 0.85rem;
+  position: absolute;
+  margin: 0;
+}
+
+.work-flow .step {
+  background: #F5F4EE;
+  border-color: #DCD8CC;
+  border-left: 4px solid #C5A46D;
+}
+
+.work-flow .step h3,
+.work-flow .step p {
+  color: #171C1A;
+}
+
+.principle {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  border-left: 3px solid #C5A46D;
+  padding: 0.15rem 0 1.15rem 1.15rem;
+}
+
+.principle-grid {
+  counter-reset: principle;
+  gap: 0.35rem;
+}
+
+.principle h3::before {
+  counter-increment: principle;
+  content: counter(principle, decimal-leading-zero);
+  margin-right: 0.55rem;
+  color: #7A5F2E;
+  font-family: var(--font-heading);
+  font-weight: 800;
+}
+
+.flow-steps h3 {
+  margin: 1.15rem 0 0;
+  padding: 0.8rem 1rem;
+  background: #103C32;
+  color: #F5F4EE;
+  border-left: 4px solid #C5A46D;
+  border-radius: 12px 12px 0 0;
+}
+
+.flow-steps h3:nth-of-type(even) {
+  background: #164A3E;
+}
+
+.flow-steps h3 + p {
+  margin-top: 0;
+  padding: 0.9rem 1rem 1rem;
+  background: #F5F4EE;
+  border: 1px solid #DCD8CC;
+  border-top: 0;
+  border-radius: 0 0 12px 12px;
+  color: #171C1A;
+}
+
+@media (max-width: 767px) {
+  body[data-page="meista"] .principle {
+    background: transparent;
+    border: 0;
+    border-left: 3px solid #C5A46D;
+    border-radius: 0;
+    padding: 0.15rem 0 1.15rem 1.15rem;
+  }
+}
+
 @media print {
   .site-header,
   .site-footer,
