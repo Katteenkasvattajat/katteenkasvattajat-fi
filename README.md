@@ -8,7 +8,7 @@ Staattinen sivusto osoitteeseen [katteenkasvattajat.fi](https://katteenkasvattaj
 - `/palvelut/` palvelut
 - `/palvelut/tarjousseuranta/` tarjousseuranta
 - `/palvelut/vanhojen-liidien-aktivointi/` vanhojen liidien aktivointi
-- `/palvelut/rakennusalan-markkinointi/` rakennusalan markkinointi
+- `/palvelut/uusasiakashankinta/` uusasiakashankinta
 - `/meista/` yritys
 - `/kartoitus/` maksuton kartoitus ja lomake
 - `/kiitos/` kiitos (noindex, ei sitemapissa)
@@ -37,6 +37,6 @@ Näitä ei ole keksitty sivulle:
 - Y-tunnus lisätään yrityksen rekisteröinnin yhteydessä
 - Puhelinnumero lisätään julkaisun yhteydessä
 
-Slogan: Enemmän kauppaa. Parempaa katetta. Kartoitus: 15 minuuttia, maksuton, puhelimessa tai videolla. Ajan voi valita myös kalenterista: https://api.leadconnectorhq.com/widget/bookings/katteenkasvattajat-maksuton-kartoitus Kohderyhmä: remontti-, rakennus- ja talotekniikkayritykset koko Suomessa (esimerkiksi LVI, sähkö, kattotyöt, maalaus, purku ja remontit).
+Slogan: Enemmän kauppaa. Parempaa katetta. Kartoitus: 15 minuuttia, maksuton, puhelimessa tai videolla. Ajan voi valita myös kalenterista: https://api.leadconnectorhq.com/widget/bookings/katteenkasvattajat-maksuton-kartoitus Kohderyhmä: palveluyritykset koko Suomessa, jotka tekevät kauppaa tarjouksilla, yhteydenotoilla tai ajanvarauksilla.
 
 Logo on v3 B1 (K ja kultainen kasvunuoli). Otsikkopalkissa on sloganiton vaakamerkki (`logo-v3-b1-header-vaalea.svg` vaalealla, `logo-v3-b1-header-tumma.svg` tummalla). Alatunnisteessa on tumma vaakamerkki sloganilla (`logo-v3-b1-tumma.svg`). Favicon on `logo-v3-b1-ikoni.svg` ja `logo-v3-b1-ikoni.png`.
