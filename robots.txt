@@ -1,0 +1,20 @@
+# Julkiset sivut saa indeksoida. Ei Disallow-sääntöjä.
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+Sitemap: https://katteenkasvattajat.fi/sitemap.xml
