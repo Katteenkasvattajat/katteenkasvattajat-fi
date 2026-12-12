@@ -6,7 +6,7 @@ Staattinen sivusto osoitteeseen [katteenkasvattajat.fi](https://katteenkasvattaj
 
 - `/` etusivu
 - `/palvelut/` palvelut
-- `/meista/` Henri Vehmas
+- `/meista/` yritys
 - `/kartoitus/` maksuton kartoitus ja lomake
 - `/kiitos/` kiitos (noindex, ei sitemapissa)
 - `/tietosuoja/` tietosuojaseloste ja evästeet
@@ -33,7 +33,6 @@ Näitä ei ole keksitty sivulle:
 
 - Y-tunnus lisätään yrityksen rekisteröinnin yhteydessä
 - Puhelinnumero lisätään julkaisun yhteydessä
-- Henrin kuva lisätään ennen julkaisua
 
 Slogan: Enemmän kauppaa. Parempaa katetta. Kartoitus: 15 minuuttia, maksuton, puhelimessa tai videolla. Ajan voi valita myös kalenterista: https://api.leadconnectorhq.com/widget/bookings/katteenkasvattajat-maksuton-kartoitus Kohderyhmä: remontti-, rakennus- ja talotekniikkayritykset koko Suomessa (esimerkiksi LVI, sähkö, kattotyöt, maalaus, purku ja remontit).
 

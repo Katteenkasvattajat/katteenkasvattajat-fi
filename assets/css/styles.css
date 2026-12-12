@@ -500,7 +500,6 @@ ol {
 }
 
 .hero-grid,
-.profile,
 .kartoitus-layout,
 .cta-inner,
 .card-grid,
@@ -516,7 +515,6 @@ ol {
 }
 
 .hero-grid > *,
-.profile > *,
 .kartoitus-layout > *,
 .cta-inner > *,
 .card-grid > *,
@@ -1089,33 +1087,6 @@ figcaption,
   align-items: center;
 }
 
-.portrait {
-  margin: 0;
-}
-
-.portrait-frame {
-  background: var(--color-green);
-  border-radius: var(--radius-lg);
-  padding: 1.25rem 1.25rem 0.5rem;
-  max-width: 18rem;
-}
-
-.portrait-frame svg {
-  width: 100%;
-  height: auto;
-}
-
-.portrait figcaption {
-  margin-top: 0.75rem;
-  max-width: 18rem;
-  font-size: 0.95rem;
-}
-
-.profile {
-  gap: 1.75rem;
-  align-items: start;
-}
-
 .principle-grid {
   margin-top: 1.25rem;
 }
@@ -1568,11 +1539,6 @@ code {
     grid-template-columns: 1fr 1fr;
   }
 
-  .profile {
-    grid-template-columns: 16rem minmax(0, 1fr);
-    align-items: start;
-  }
-
   .kartoitus-layout {
     grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
     align-items: start;
@@ -1724,8 +1690,7 @@ code {
   body[data-page="etusivu"] .card-grid,
   body[data-page="etusivu"] .signal-list,
   body[data-page="etusivu"] .step-list,
-  body[data-page="palvelut"] .step-list,
-  body[data-page="etusivu"] .profile {
+  body[data-page="palvelut"] .step-list {
     gap: 0.7rem;
   }
 
